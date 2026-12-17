@@ -142,14 +142,6 @@ npm start                  # 启动原始单账号命令行脚本
 ## 许可证
 
 项目采用 MIT License。第三方游戏素材、协议名称及相关商标归各自权利人所有。
-
-## 支持项目
-
-如果这个项目对你有帮助，可以自愿支持后续维护。打赏不是下载、使用或获取功能的前提，也不会影响项目的开源许可。
-
-<p align="center">
-  <img src="docs/assets/donate-alipay.jpg" alt="支付宝打赏码" width="340" />
-  &nbsp;&nbsp;
   <img src="docs/assets/donate-wechat.png" alt="微信打赏码" width="340" />
 </p>
 
