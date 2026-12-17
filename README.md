@@ -142,7 +142,3 @@ npm start                  # 启动原始单账号命令行脚本
 ## 许可证
 
 项目采用 MIT License。第三方游戏素材、协议名称及相关商标归各自权利人所有。
-  <img src="docs/assets/donate-wechat.png" alt="微信打赏码" width="340" />
-</p>
-
-<p align="center">支付宝 · 微信</p>
